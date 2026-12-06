@@ -2,6 +2,10 @@
 
 # Laravel Rust IP Reputation
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ip-reputation?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ip-reputation/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ip-reputation/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ip-reputation/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ip-reputation?style=flat-square)](LICENSE.md)
+
 IP reputation for [Laravel for Rust](https://laravel.com/rust). Ask a provider what it knows about a public IP, keep the verdict in the cache, and stay inside each provider's free tier:
 
 - VirusTotal, AbuseIPDB, GreyNoise, AlienVault OTX, Shodan InternetDB (no key), IPQualityScore and CrowdSec CTI;
