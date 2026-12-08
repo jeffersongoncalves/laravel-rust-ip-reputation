@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-ip-reputation"
+name = "jeffersongoncalves-laravel-rust-ip-reputation"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "IP reputation for Laravel for Rust: VirusTotal, AbuseIPDB, GreyNo
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-ip-reputation"
 keywords = ["laravel", "ip-reputation", "abuseipdb", "virustotal", "security"]
+
+[lib]
+name = "laravel_rust_ip_reputation"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
