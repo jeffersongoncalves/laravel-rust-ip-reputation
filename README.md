@@ -25,7 +25,7 @@ Rust port of [jeffersongoncalves/laravel-ip-reputation](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-ip-reputation = { git = "https://github.com/jeffersongoncalves/laravel-rust-ip-reputation" }
+laravel-rust-ip-reputation = "0.2"
 ```
 
 ```rust
